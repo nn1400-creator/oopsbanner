@@ -10,7 +10,7 @@
 */
 
 // Extend use case UC2 to use String.join() method to create each line of the "00PS" banner
-// instead of concatenating strings with the + operator. This is essentially to overcome the
+// instead of concatenating strings with the , operator. This is essentially to overcome the
 // drawbacks of using the operator for string concatenation which essentially creates
 // multiple intermediate String objects in memory leading to inefficiency.
 
@@ -25,6 +25,13 @@ public class oopsbannerUC3 {
     // String.join() method for better readability and efficiency.
     // Each line corresponds to a row in the banner for the letters 0, 0, P, S.
 public static void main(String[] args) {
+    System.out.println(String.join(" ", "   ***   ", "   ***   ", "  ***** ", "   *****"));
+    System.out.println(String.join(" ", " **   ** ", " **   ** ", " **   **", " **     "));
+    System.out.println(String.join(" ", "**     **", "**     **", " **   **", "**      "));
+    System.out.println(String.join(" ", "**     **", "**     **", " ****** ", "  ***** "));
+    System.out.println(String.join(" ", "**     **", "**     **", " **     ", "      **" ));
+    System.out.println(String.join(" ", " **   ** ", " **   ** ", " **     ", " **   **" ));
+    System.out.println(String.join(" ", "   ***   ", "   ***   ", " **     ", "  ***** " ));
 
 
     
